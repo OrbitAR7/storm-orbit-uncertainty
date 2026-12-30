@@ -1,0 +1,8 @@
+the same size every day, 24 h: inside 95% 0.943, inside 68% 0.672, mean squared 1.07
+the same size every day, 48 h: inside 95% 0.943, inside 68% 0.652, mean squared 1.07
+the same size every day, 72 h: inside 95% 0.940, inside 68% 0.675, mean squared 1.08
+   counting error of the 95% number: 0.011 | recovered from the misses: [2.2627330e-01 2.4000000e-06 2.0108223e+01] put in: (0.2, 0.0, 3e-06)
+larger in storms, 24 h: inside 95% 0.955, inside 68% 0.675, mean squared 1.05
+larger in storms, 48 h: inside 95% 0.963, inside 68% 0.642, mean squared 1.05
+larger in storms, 72 h: inside 95% 0.950, inside 68% 0.650, mean squared 1.06
+   counting error of the 95% number: 0.011 | recovered from the misses: [8.955890e-02 4.847593e-01 4.000000e-06 2.540000e-05] put in: (0.1, 0.5, 3e-06)

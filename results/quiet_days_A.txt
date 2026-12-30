@@ -1,0 +1,6 @@
+2014 fit left 0.94 m (median), 1.29 m (worst) | without sunlight 1.72, with twice as much 1.19 | drag factor 0.0069
+2015 fit left 0.75 m (median), 1.20 m (worst) | without sunlight 1.61, with twice as much 1.25 | drag factor 0.0064
+2016 fit left 0.81 m (median), 1.37 m (worst) | without sunlight 1.69, with twice as much 1.13 | drag factor 0.0089
+2017 fit left 0.72 m (median), 1.05 m (worst) | without sunlight 1.61, with twice as much 1.20 | drag factor 0.0081
+2018 fit left 0.71 m (median), 1.18 m (worst) | without sunlight 1.45, with twice as much 1.19 | drag factor 0.0168
+2019 fit left 0.68 m (median), 1.14 m (worst) | without sunlight 1.51, with twice as much 1.20 | drag factor 0.0036

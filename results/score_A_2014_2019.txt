@@ -1,0 +1,77 @@
+
+After 24 hours, sorted by the storm level known at the start
+                      rule             n  inside 95% range       inside 68% range       mean squared (1 is right)
+all                   published     2135   94.4 (93.1 to  95.6)   68.0 (65.3 to  70.7)   1.26 (1.04 to  1.55)  no difference found
+all                   fitted        2135   97.8 (97.0 to  98.6)   79.6 (77.2 to  82.0)   0.78 (0.64 to  0.96)  too wide
+all                   storm-aware   2135   97.4 (96.5 to  98.3)   75.7 (73.0 to  78.2)   0.87 (0.72 to  1.06)  too wide
+storm level under 15  published     1495   96.5 (95.3 to  97.7)   72.7 (69.9 to  75.7)   1.05 (0.81 to  1.40)  too wide
+storm level under 15  fitted        1495   98.9 (98.4 to  99.5)   84.2 (81.7 to  86.8)   0.64 (0.49 to  0.86)  too wide
+storm level under 15  storm-aware   1495   97.3 (96.1 to  98.4)   74.7 (72.0 to  77.5)   0.90 (0.72 to  1.14)  too wide
+15 to 30              published      512   92.0 (89.7 to  94.2)   60.0 (55.3 to  64.4)   1.60 (1.22 to  2.14)  too narrow
+15 to 30              fitted         512   96.5 (94.5 to  98.2)   72.3 (68.2 to  76.2)   1.01 (0.77 to  1.36)  no difference found
+15 to 30              storm-aware    512   97.7 (96.0 to  99.0)   77.0 (72.9 to  80.8)   0.86 (0.64 to  1.18)  too wide
+30 and over           published      128   78.9 (71.2 to  86.2)   44.5 (34.7 to  54.0)   2.33 (1.87 to  2.81)  too narrow
+30 and over           fitted         128   89.8 (84.8 to  94.3)   54.7 (44.9 to  64.3)   1.46 (1.16 to  1.78)  too narrow
+30 and over           storm-aware    128   98.4 (95.8 to 100.0)   82.0 (74.2 to  88.7)   0.60 (0.46 to  0.76)  too wide
+
+After 48 hours, sorted by the storm level known at the start
+                      rule             n  inside 95% range       inside 68% range       mean squared (1 is right)
+all                   published     2110   94.0 (92.7 to  95.3)   67.4 (64.6 to  70.4)   1.27 (1.06 to  1.54)  no difference found
+all                   fitted        2110   97.3 (96.4 to  98.1)   75.6 (73.2 to  78.2)   0.89 (0.75 to  1.08)  too wide
+all                   storm-aware   2110   96.5 (95.6 to  97.5)   73.2 (70.2 to  76.1)   0.98 (0.83 to  1.18)  too wide
+storm level under 15  published     1478   96.0 (94.8 to  97.2)   71.2 (68.1 to  74.4)   1.10 (0.87 to  1.43)  no difference found
+storm level under 15  fitted        1478   98.5 (97.9 to  99.1)   79.3 (76.8 to  82.0)   0.77 (0.61 to  1.00)  too wide
+storm level under 15  storm-aware   1478   96.5 (95.4 to  97.6)   71.4 (68.1 to  74.7)   1.03 (0.83 to  1.28)  too wide
+15 to 30              published      507   90.5 (87.8 to  93.1)   61.5 (56.6 to  66.6)   1.59 (1.26 to  2.01)  too narrow
+15 to 30              fitted         507   94.9 (92.6 to  96.9)   70.0 (65.3 to  74.9)   1.13 (0.89 to  1.44)  no difference found
+15 to 30              storm-aware    507   96.4 (94.5 to  98.2)   75.9 (71.8 to  80.0)   0.96 (0.75 to  1.24)  no difference found
+30 and over           published      125   84.8 (77.8 to  91.4)   46.4 (36.1 to  56.6)   1.96 (1.53 to  2.45)  too narrow
+30 and over           fitted         125   92.0 (86.4 to  96.4)   55.2 (45.5 to  64.5)   1.38 (1.08 to  1.73)  no difference found
+30 and over           storm-aware    125   97.6 (94.6 to 100.0)   84.0 (77.2 to  89.8)   0.57 (0.42 to  0.76)  no difference found
+
+After 72 hours, sorted by the storm level known at the start
+                      rule             n  inside 95% range       inside 68% range       mean squared (1 is right)
+all                   published     2085   93.7 (92.3 to  95.1)   65.7 (62.4 to  69.1)   1.25 (1.05 to  1.51)  no difference found
+all                   fitted        2085   97.5 (96.6 to  98.4)   75.1 (72.2 to  77.9)   0.87 (0.73 to  1.05)  too wide
+all                   storm-aware   2085   96.9 (96.0 to  97.8)   72.9 (69.5 to  76.2)   0.95 (0.80 to  1.14)  too wide
+storm level under 15  published     1460   95.2 (93.7 to  96.6)   68.1 (64.2 to  72.1)   1.13 (0.91 to  1.47)  no difference found
+storm level under 15  fitted        1460   98.7 (98.0 to  99.3)   77.6 (74.5 to  80.6)   0.78 (0.63 to  1.02)  too wide
+storm level under 15  storm-aware   1460   96.9 (95.7 to  98.0)   70.6 (66.8 to  74.5)   1.01 (0.83 to  1.28)  too wide
+15 to 30              published      501   91.4 (88.9 to  93.8)   62.7 (57.8 to  67.5)   1.45 (1.17 to  1.77)  too narrow
+15 to 30              fitted         501   95.4 (93.2 to  97.4)   70.5 (65.6 to  75.3)   1.01 (0.82 to  1.25)  no difference found
+15 to 30              storm-aware    501   96.8 (95.1 to  98.4)   76.6 (71.9 to  81.2)   0.87 (0.70 to  1.08)  too wide
+30 and over           published      124   85.5 (78.5 to  91.5)   50.0 (40.2 to  59.2)   1.88 (1.44 to  2.41)  too narrow
+30 and over           fitted         124   91.9 (86.4 to  96.4)   63.7 (54.6 to  72.2)   1.31 (1.00 to  1.68)  no difference found
+30 and over           storm-aware    124   97.6 (94.5 to 100.0)   83.9 (77.5 to  89.8)   0.57 (0.41 to  0.79)  no difference found
+
+After 24 hours, sorted by what then happened (highest ap in the predicted day)
+                      rule             n  inside 95% range       inside 68% range       mean squared (1 is right)
+ap up to 15           published     1347   95.3 (93.9 to  96.6)   68.6 (65.6 to  71.7)   1.00 (0.89 to  1.11)
+ap up to 15           fitted        1347   99.1 (98.5 to  99.6)   80.6 (77.8 to  83.5)   0.62 (0.55 to  0.69)
+ap up to 15           storm-aware   1347   97.6 (96.5 to  98.6)   72.9 (69.8 to  76.0)   0.81 (0.72 to  0.90)
+ap 18 to 67           published      744   94.5 (92.3 to  96.4)   68.7 (64.4 to  72.5)   1.16 (0.95 to  1.44)
+ap 18 to 67           fitted         744   97.2 (95.4 to  98.6)   79.6 (75.7 to  83.0)   0.72 (0.59 to  0.90)
+ap 18 to 67           storm-aware    744   98.0 (96.6 to  99.1)   81.7 (78.0 to  85.0)   0.66 (0.52 to  0.85)
+ap 80 and over        published       44   63.6 (51.1 to  75.0)   36.4 (24.3 to  48.1)  10.79 (2.98 to 24.54)
+ap 80 and over        fitted          44   68.2 (54.5 to  80.4)   47.7 (33.3 to  60.5)   6.73 (1.85 to 15.19)
+ap 80 and over        storm-aware     44   81.8 (69.4 to  91.7)   59.1 (43.6 to  72.9)   6.32 (1.27 to 15.43)
+
+Size of the miss after 24 hours [m], median and 95th percentile
+                      NOAA forecast    yesterday carried on   what really came
+ap up to 15              73    414      48    357      39    250    n = 1347
+ap 18 to 67             104    521     111    534      80    350    n = 744
+ap 80 and over          313   1080     346    977     185    764    n = 44
+
+Farthest outside the storm-aware range after 24 hours
+Swarm A 2018-08-26  miss    1002 m, 12.2 sigma, storm level at start  12, highest ap that day 154
+Swarm A 2017-05-28  miss     902 m,  7.8 sigma, storm level at start  15, highest ap that day 132
+Swarm A 2014-05-13  miss    2213 m,  5.7 sigma, storm level at start   7, highest ap that day   4
+Swarm A 2018-06-18  miss     242 m,  4.7 sigma, storm level at start   8, highest ap that day  27
+Swarm A 2016-08-03  miss     516 m,  4.4 sigma, storm level at start  20, highest ap that day  48
+Swarm A 2019-05-14  miss     304 m,  3.6 sigma, storm level at start   6, highest ap that day  94
+Swarm A 2018-06-23  miss     189 m,  3.6 sigma, storm level at start   5, highest ap that day  27
+Swarm A 2018-06-07  miss     204 m,  3.2 sigma, storm level at start   6, highest ap that day  12
+Swarm A 2019-10-01  miss     289 m,  3.1 sigma, storm level at start  12, highest ap that day  27
+Swarm A 2017-04-04  miss     329 m,  2.9 sigma, storm level at start   5, highest ap that day  39
+Swarm A 2018-03-10  miss     207 m,  2.8 sigma, storm level at start  10, highest ap that day  27
+Swarm A 2015-03-17  miss    1111 m,  2.6 sigma, storm level at start  15, highest ap that day 179
