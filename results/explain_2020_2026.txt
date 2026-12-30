@@ -1,0 +1,33 @@
+All numbers are for 24 hours ahead.
+
+Is the storm-aware rule only better because it is wider? Test years, smaller is better in both scores.
+                        published  fitted  storm-aware
+storm level under 15
+  half width, median [m]      392     504          425
+  CRPS [m]                    118     127          121
+  minus log likelihood       6.36    6.46         6.38
+15 to 30
+  half width, median [m]      733     944         1021
+  CRPS [m]                    221     229          236
+  minus log likelihood       7.24    7.27         7.32
+30 and over
+  half width, median [m]     1005    1304         2243
+  CRPS [m]                    669     651          660
+  minus log likelihood       9.50    8.79         8.29
+
+Strongest storms: inside the 95% range
+                        published  fitted  storm-aware     n   separate days
+storm level 30 to 50         86.6    92.5         96.0    253      132
+50 to 80                     73.9    85.2         96.6     88       45
+80 and over                  46.4    57.1         85.7     28       14
+
+Mean squared miss of the storm-aware rule (1 is right) by solar activity, storm level under 30
+F10.7, mean of 81 days     Swarm A 2014 to 2019        Swarm A and B 2020 to 2026
+ 60 to  75                 1.23  (n =  716)             0.92  (n =  762)
+ 75 to 100                 0.91  (n =  563)             0.98  (n =  715)
+100 to 140                 0.52  (n =  469)             0.62  (n = 1059)
+140 to 180                 0.56  (n =  259)             0.44  (n = 1400)
+180 to 300                    -                        0.31  (n =  470)
+
+Days with ap of 80 or more (154 predictions): root mean square miss 1897 m with the forecast, 1592 m with the space weather that really came.
+The real space weather takes away 30% of the squared miss.
